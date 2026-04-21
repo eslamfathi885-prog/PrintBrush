@@ -14,7 +14,7 @@ public class PaintBrush extends JFrame {
     private ArrayList<ShapeEntity> shapesList = new ArrayList<>();
 
     public PaintBrush() {
-        setTitle("Abstract Paint Brush");
+        setTitle("Paint Brush");
         setSize(1100, 800);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLayout(new BorderLayout());
